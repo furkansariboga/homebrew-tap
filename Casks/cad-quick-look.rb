@@ -1,0 +1,42 @@
+cask "cad-quick-look" do
+  version "1.0.0"
+  sha256 "497c37e2a822837fa9889d9ea012bbbde0a70f9be330c83511cfee8b79b9d1ed"
+
+  url "https://github.com/furkansariboga/cad-quick-look/releases/download/v#{version}/CADQuickLook-#{version}.zip"
+  name "CAD Quick Look"
+  desc "Quick Look preview and thumbnails for CAD and 3D files"
+  homepage "https://github.com/furkansariboga/cad-quick-look"
+
+  depends_on :macos
+
+  app "CAD Quick Look.app"
+
+  # The app is ad-hoc signed and not notarized, so Gatekeeper refuses to open it
+  # while it has the quarantine mark of a download. This removes the mark from
+  # this app only, before Homebrew moves it to the Applications folder. It does
+  # not change any security setting of the Mac.
+  preflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{staged_path}}/CAD Quick Look.app"]
+  end
+
+  uninstall quit: "io.github.furkansariboga.CADQuickLook"
+
+  zap trash: [
+    "~/Library/Application Scripts/io.github.furkansariboga.CADQuickLook.*",
+    "~/Library/Containers/io.github.furkansariboga.CADQuickLook.*",
+    "~/Library/Preferences/io.github.furkansariboga.CADQuickLook.plist",
+  ]
+
+  caveats <<~EOS
+    Open the app once, so that macOS finds its Quick Look extension:
+      open "#{appdir}/CAD Quick Look.app"
+
+    The app is not notarized by Apple. This cask removed the quarantine mark
+    from this app, so Gatekeeper does not check it when it opens. No other app
+    and no security setting is changed.
+
+    If you turn on the switch for STL, OBJ and PLY in the app, turn it off
+    before you uninstall. This gives these files back to Apple's viewer.
+  EOS
+end
