@@ -1,6 +1,6 @@
 cask "cad-quick-look" do
-  version "1.0.0"
-  sha256 "497c37e2a822837fa9889d9ea012bbbde0a70f9be330c83511cfee8b79b9d1ed"
+  version "1.0.1"
+  sha256 "3de14a321917816254987a17d3cd2db19980bf7654d4ba95b4e532f556175c78"
 
   url "https://github.com/furkansariboga/cad-quick-look/releases/download/v#{version}/CADQuickLook-#{version}.zip"
   name "CAD Quick Look"
