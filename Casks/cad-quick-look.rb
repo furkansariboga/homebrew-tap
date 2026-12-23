@@ -29,7 +29,8 @@ cask "cad-quick-look" do
   ]
 
   caveats <<~EOS
-    Open the app once, so that macOS finds its Quick Look extension:
+    Open the app once now, and once after each update. macOS finds its Quick Look
+    extension only then:
       open "#{appdir}/CAD Quick Look.app"
 
     The app is not notarized by Apple. This cask removed the quarantine mark

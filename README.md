@@ -16,8 +16,8 @@ brew install --cask furkansariboga/tap/cad-quick-look
 open "/Applications/CAD Quick Look.app"
 ```
 
-Open the app once, as above. macOS finds the Quick Look extension only then.
-After that, select a CAD file in Finder and press Space.
+Open the app once, as above, and once after each update. macOS finds the Quick
+Look extension only then. After that, select a CAD file in Finder and press Space.
 
 With the full name, Homebrew trusts only this cask, not the whole tap.
 
@@ -52,6 +52,8 @@ the app in System Settings > Privacy & Security.
 brew upgrade --cask cad-quick-look
 ```
 
+Then open the app once, or the preview does not come back.
+
 ```bash
 brew uninstall --cask cad-quick-look
 ```
@@ -76,8 +78,8 @@ brew install --cask furkansariboga/tap/cad-quick-look
 open "/Applications/CAD Quick Look.app"
 ```
 
-Uygulamayı yukarıdaki gibi bir kez açın. macOS, Quick Look eklentisini ancak o
-zaman bulur. Sonra Finder'da bir CAD dosyası seçip boşluk tuşuna basın.
+Uygulamayı yukarıdaki gibi bir kez açın, her güncellemeden sonra da bir kez açın.
+macOS, Quick Look eklentisini ancak o zaman bulur. Sonra Finder'da bir CAD dosyası seçip boşluk tuşuna basın.
 
 Homebrew macOS 10.15'te çalışmaz. Bu sürümde
 [zip dosyasını](https://github.com/furkansariboga/cad-quick-look/releases) kullanın.
@@ -93,7 +95,8 @@ Gatekeeper açık kalır, başka hiçbir uygulama veya güvenlik ayarı değişm
 Bunu istemiyorsanız zip dosyasını indirin ve uygulamaya Sistem Ayarları >
 Gizlilik ve Güvenlik bölümünden izin verin.
 
-**Güncelleme:** `brew upgrade --cask cad-quick-look`
+**Güncelleme:** `brew upgrade --cask cad-quick-look`. Ardından uygulamayı bir kez
+açın, yoksa önizleme geri gelmez.
 
 **Kaldırma:** `brew uninstall --cask cad-quick-look`
 
