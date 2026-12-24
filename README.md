@@ -25,6 +25,31 @@ open "/Applications/CAD Quick Look.app"
 
 With the full name, Homebrew trusts only that cask, not the whole tap.
 
+### All apps except CAD Quick Look at once
+
+`asil-preview-toolkit` installs the other eight apps:
+
+```bash
+brew trust furkansariboga/tap
+```
+
+```bash
+brew install --cask furkansariboga/tap/asil-preview-toolkit
+```
+
+```bash
+open /Applications/*"Quick Look.app"
+```
+
+- The first command trusts every cask in this tap, now and later. Homebrew needs
+  this, because the set installs other casks. To take it back, run
+  `brew untrust furkansariboga/tap`.
+- The last command opens every app in Applications whose name ends in "Quick Look".
+- `brew upgrade` updates the apps. Then run the last command again.
+- `brew uninstall --cask asil-preview-toolkit` removes only the set, and the apps
+  stay. Uninstall them by their own names. While the set is installed, Homebrew
+  does not uninstall a single app of it.
+
 Homebrew does not run on macOS 10.15. There, use the zip from the releases of
 the app.
 
@@ -109,6 +134,31 @@ Quick Look eklentisini ancak o zaman bulur. Örneğin:
 ```bash
 open "/Applications/CAD Quick Look.app"
 ```
+
+### CAD Quick Look dışındaki uygulamaların hepsi birden
+
+`asil-preview-toolkit` diğer sekiz uygulamayı kurar:
+
+```bash
+brew trust furkansariboga/tap
+```
+
+```bash
+brew install --cask furkansariboga/tap/asil-preview-toolkit
+```
+
+```bash
+open /Applications/*"Quick Look.app"
+```
+
+- İlk komut bu tap'teki şimdiki ve gelecekteki bütün cask'lere güvenir. Paket
+  başka cask'leri kurduğu için Homebrew bunu ister. Geri almak için
+  `brew untrust furkansariboga/tap` komutunu çalıştırın.
+- Son komut, Uygulamalar klasöründe adı "Quick Look" ile biten bütün uygulamaları açar.
+- `brew upgrade` uygulamaları günceller. Ardından son komutu yeniden çalıştırın.
+- `brew uninstall --cask asil-preview-toolkit` yalnızca paketi kaldırır, uygulamalar
+  kalır. Onları kendi adlarıyla kaldırın. Paket kuruluyken Homebrew içindeki tek bir
+  uygulamayı kaldırmaz.
 
 Homebrew macOS 10.15'te çalışmaz. Bu sürümde uygulamanın sürümler sayfasındaki
 zip dosyasını kullanın.
