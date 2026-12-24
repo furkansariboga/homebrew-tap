@@ -60,7 +60,16 @@ brew upgrade --cask cad-quick-look
 brew uninstall --cask cad-quick-look
 ```
 
-After an update, open the app once, or the preview does not come back.
+After an update, open the app once, or the preview does not come back. During an
+update Homebrew can warn that the signer of the app changed. That is normal for
+these apps, because they have no Apple Developer signature.
+
+**DXF Quick Look is now Drawing Quick Look.** If you have the old app from this
+tap, this command removes it and installs the new one:
+
+```bash
+brew install --cask furkansariboga/tap/drawing-quick-look
+```
 
 **CAD Quick Look only:** if you turned on the switch for STL, OBJ and PLY in the
 app, turn it off before you uninstall. If the app is already gone, this gives
@@ -123,7 +132,16 @@ brew upgrade --cask cad-quick-look
 brew uninstall --cask cad-quick-look
 ```
 
-Güncellemeden sonra uygulamayı bir kez açın, yoksa önizleme geri gelmez.
+Güncellemeden sonra uygulamayı bir kez açın, yoksa önizleme geri gelmez. Homebrew
+güncelleme sırasında uygulamanın imzasının değiştiğini söyleyebilir. Apple Developer
+imzası olmayan bu uygulamalarda bu normaldir.
+
+**DXF Quick Look'un yeni adı Drawing Quick Look.** Eski uygulamayı bu tap'ten
+kurduysanız şu komut onu kaldırır ve yenisini kurar:
+
+```bash
+brew install --cask furkansariboga/tap/drawing-quick-look
+```
 
 **Yalnızca CAD Quick Look için:** uygulamada STL, OBJ ve PLY seçeneğini açtıysanız
 kaldırmadan önce kapatın. Uygulamayı zaten kaldırdıysanız şu komut bu dosyaları
