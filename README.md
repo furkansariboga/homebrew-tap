@@ -27,7 +27,7 @@ With the full name, Homebrew trusts only that cask, not the whole tap.
 
 ### All apps except CAD Quick Look at once
 
-`asil-preview-toolkit` installs the other eight apps:
+`asil-preview-toolkit` installs the other nine apps:
 
 ```bash
 brew trust furkansariboga/tap
@@ -138,7 +138,7 @@ open "/Applications/CAD Quick Look.app"
 
 ### CAD Quick Look dışındaki uygulamaların hepsi birden
 
-`asil-preview-toolkit` diğer sekiz uygulamayı kurar:
+`asil-preview-toolkit` diğer dokuz uygulamayı kurar:
 
 ```bash
 brew trust furkansariboga/tap

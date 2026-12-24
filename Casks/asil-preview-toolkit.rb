@@ -1,10 +1,10 @@
 cask "asil-preview-toolkit" do
-  version "1.0.0"
-  sha256 "b3e1aa0e4ac81df294d8d7288fdd2ad48a0c32aeb93fc437b5d6152bf2296b2e"
+  version "1.1.0"
+  sha256 "b3dcf888f51261be6aa1e30924846702043f7b9d67355a4e0f4a7b440aba2528"
 
   url "https://github.com/furkansariboga/homebrew-tap/releases/download/asil-preview-toolkit-#{version}/asil-preview-toolkit-#{version}.txt"
   name "Asil Preview Toolkit"
-  desc "Set of eight Quick Look apps for engineering, data and text files"
+  desc "Set of nine Quick Look apps for engineering, data and text files"
   homepage "https://github.com/furkansariboga/homebrew-tap"
 
   livecheck do
@@ -14,6 +14,7 @@ cask "asil-preview-toolkit" do
 
   depends_on cask: [
     "furkansariboga/tap/circuit-quick-look",
+    "furkansariboga/tap/code-quick-look",
     "furkansariboga/tap/data-quick-look",
     "furkansariboga/tap/drawing-quick-look",
     "furkansariboga/tap/fcstd-quick-look",
