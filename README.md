@@ -14,6 +14,7 @@ Quick Look apps for macOS. Select a file in Finder, press Space, and look at it.
 | [Data Quick Look](https://github.com/furkansariboga/data-quick-look) | SQLite, Parquet and HDF5 files as tables | `brew install --cask furkansariboga/tap/data-quick-look` |
 | [Mesh Quick Look](https://github.com/furkansariboga/mesh-quick-look) | Simulation meshes and results in 3D: VTK, Gmsh and Abaqus input files | `brew install --cask furkansariboga/tap/mesh-quick-look` |
 | [Markdown Quick Look](https://github.com/furkansariboga/markdown-quick-look) | Markdown files with tables, code, math and diagrams | `brew install --cask furkansariboga/tap/markdown-quick-look` |
+| [Circuit Quick Look](https://github.com/furkansariboga/circuit-quick-look) | KiCad boards, schematics, footprints and symbols | `brew install --cask furkansariboga/tap/circuit-quick-look` |
 
 **Open each app once after you install it, and once after each update.** macOS
 finds the Quick Look extension only then. For example:
@@ -100,6 +101,7 @@ macOS için Quick Look uygulamaları. Finder'da bir dosya seçip boşluk tuşuna
 | [Data Quick Look](https://github.com/furkansariboga/data-quick-look) | SQLite, Parquet ve HDF5 dosyaları, tablo olarak | `brew install --cask furkansariboga/tap/data-quick-look` |
 | [Mesh Quick Look](https://github.com/furkansariboga/mesh-quick-look) | Analiz ağları ve sonuçları, 3D olarak: VTK, Gmsh ve Abaqus girdi dosyaları | `brew install --cask furkansariboga/tap/mesh-quick-look` |
 | [Markdown Quick Look](https://github.com/furkansariboga/markdown-quick-look) | Markdown dosyaları: tablo, kod, matematik ve diyagramlarla | `brew install --cask furkansariboga/tap/markdown-quick-look` |
+| [Circuit Quick Look](https://github.com/furkansariboga/circuit-quick-look) | KiCad kartları, şemaları, footprint ve sembolleri | `brew install --cask furkansariboga/tap/circuit-quick-look` |
 
 **Her uygulamayı kurduktan sonra ve her güncellemeden sonra bir kez açın.** macOS,
 Quick Look eklentisini ancak o zaman bulur. Örneğin:
