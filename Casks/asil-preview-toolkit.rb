@@ -7,6 +7,11 @@ cask "asil-preview-toolkit" do
   desc "Set of eight Quick Look apps for engineering, data and text files"
   homepage "https://github.com/furkansariboga/homebrew-tap"
 
+  livecheck do
+    url :url
+    regex(/^asil-preview-toolkit[._-]v?(\d+(?:\.\d+)+)$/i)
+  end
+
   depends_on cask: [
     "furkansariboga/tap/circuit-quick-look",
     "furkansariboga/tap/data-quick-look",
