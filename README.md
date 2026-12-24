@@ -10,6 +10,10 @@ Quick Look apps for macOS. Select a file in Finder, press Space, and look at it.
 | [DXF Quick Look](https://github.com/furkansariboga/dxf-quick-look) | DXF drawings | `brew install --cask furkansariboga/tap/dxf-quick-look` |
 | [FCStd Quick Look](https://github.com/furkansariboga/fcstd-quick-look) | FreeCAD documents (.FCStd) in 3D | `brew install --cask furkansariboga/tap/fcstd-quick-look` |
 | [G-code Quick Look](https://github.com/furkansariboga/gcode-quick-look) | G-code tool paths of 3D printing and CNC, in 3D | `brew install --cask furkansariboga/tap/gcode-quick-look` |
+| [PCB Layer Quick Look](https://github.com/furkansariboga/pcb-layer-quick-look) | Gerber and Excellon files: layers and drill holes of circuit boards | `brew install --cask furkansariboga/tap/pcb-layer-quick-look` |
+| [Data Quick Look](https://github.com/furkansariboga/data-quick-look) | SQLite, Parquet and HDF5 files as tables | `brew install --cask furkansariboga/tap/data-quick-look` |
+| [Mesh Quick Look](https://github.com/furkansariboga/mesh-quick-look) | Simulation meshes and results in 3D: VTK, Gmsh and Abaqus input files | `brew install --cask furkansariboga/tap/mesh-quick-look` |
+| [Markdown Quick Look](https://github.com/furkansariboga/markdown-quick-look) | Markdown files with tables, code, math and diagrams | `brew install --cask furkansariboga/tap/markdown-quick-look` |
 
 **Open each app once after you install it, and once after each update.** macOS
 finds the Quick Look extension only then. For example:
@@ -83,6 +87,10 @@ macOS için Quick Look uygulamaları. Finder'da bir dosya seçip boşluk tuşuna
 | [DXF Quick Look](https://github.com/furkansariboga/dxf-quick-look) | DXF çizimleri | `brew install --cask furkansariboga/tap/dxf-quick-look` |
 | [FCStd Quick Look](https://github.com/furkansariboga/fcstd-quick-look) | FreeCAD belgeleri (.FCStd), 3D olarak | `brew install --cask furkansariboga/tap/fcstd-quick-look` |
 | [G-code Quick Look](https://github.com/furkansariboga/gcode-quick-look) | 3D baskı ve CNC için G-code takım yolları, 3D olarak | `brew install --cask furkansariboga/tap/gcode-quick-look` |
+| [PCB Layer Quick Look](https://github.com/furkansariboga/pcb-layer-quick-look) | Gerber ve Excellon dosyaları: devre kartlarının katmanları ve delikleri | `brew install --cask furkansariboga/tap/pcb-layer-quick-look` |
+| [Data Quick Look](https://github.com/furkansariboga/data-quick-look) | SQLite, Parquet ve HDF5 dosyaları, tablo olarak | `brew install --cask furkansariboga/tap/data-quick-look` |
+| [Mesh Quick Look](https://github.com/furkansariboga/mesh-quick-look) | Analiz ağları ve sonuçları, 3D olarak: VTK, Gmsh ve Abaqus girdi dosyaları | `brew install --cask furkansariboga/tap/mesh-quick-look` |
+| [Markdown Quick Look](https://github.com/furkansariboga/markdown-quick-look) | Markdown dosyaları: tablo, kod, matematik ve diyagramlarla | `brew install --cask furkansariboga/tap/markdown-quick-look` |
 
 **Her uygulamayı kurduktan sonra ve her güncellemeden sonra bir kez açın.** macOS,
 Quick Look eklentisini ancak o zaman bulur. Örneğin:
