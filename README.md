@@ -43,7 +43,8 @@ open /Applications/*"Quick Look.app"
 
 - The first command trusts every cask in this tap, now and later. Homebrew needs
   this, because the set installs other casks. To take it back, run
-  `brew untrust furkansariboga/tap`.
+  `brew untrust furkansariboga/tap`. Homebrew then also stops updating the apps from
+  this tap until you trust them again.
 - The last command opens every app in Applications whose name ends in "Quick Look".
 - `brew upgrade` updates the apps. Then run the last command again.
 - `brew uninstall --cask asil-preview-toolkit` removes only the set, and the apps
@@ -153,7 +154,8 @@ open /Applications/*"Quick Look.app"
 
 - İlk komut bu tap'teki şimdiki ve gelecekteki bütün cask'lere güvenir. Paket
   başka cask'leri kurduğu için Homebrew bunu ister. Geri almak için
-  `brew untrust furkansariboga/tap` komutunu çalıştırın.
+  `brew untrust furkansariboga/tap` komutunu çalıştırın. O zaman yeniden güvenene
+  kadar Homebrew bu tap'teki uygulamaları güncellemez.
 - Son komut, Uygulamalar klasöründe adı "Quick Look" ile biten bütün uygulamaları açar.
 - `brew upgrade` uygulamaları günceller. Ardından son komutu yeniden çalıştırın.
 - `brew uninstall --cask asil-preview-toolkit` yalnızca paketi kaldırır, uygulamalar
