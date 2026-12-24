@@ -1,6 +1,6 @@
 cask "fcstd-quick-look" do
-  version "1.0.0"
-  sha256 "00182bd8bd57777906026ae463e357b90ef7068effedf290546c5c51031038fb"
+  version "1.0.1"
+  sha256 "f215abadcf84371a22e64b6677cf48b487486e0950c8c5bc59287e50606295e3"
 
   url "https://github.com/furkansariboga/fcstd-quick-look/releases/download/v#{version}/FCStdQuickLook-#{version}.zip"
   name "FCStd Quick Look"
