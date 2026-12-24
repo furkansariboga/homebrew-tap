@@ -7,7 +7,7 @@ Quick Look apps for macOS. Select a file in Finder, press Space, and look at it.
 | App | Shows | Install |
 | --- | --- | --- |
 | [CAD Quick Look](https://github.com/furkansariboga/cad-quick-look) | STEP, IGES, BREP, STL, 3MF, OBJ and other 3D files | `brew install --cask furkansariboga/tap/cad-quick-look` |
-| [DXF Quick Look](https://github.com/furkansariboga/dxf-quick-look) | DXF drawings | `brew install --cask furkansariboga/tap/dxf-quick-look` |
+| [Drawing Quick Look](https://github.com/furkansariboga/drawing-quick-look) | DXF drawings | `brew install --cask furkansariboga/tap/drawing-quick-look` |
 | [FCStd Quick Look](https://github.com/furkansariboga/fcstd-quick-look) | FreeCAD documents (.FCStd) in 3D | `brew install --cask furkansariboga/tap/fcstd-quick-look` |
 | [G-code Quick Look](https://github.com/furkansariboga/gcode-quick-look) | G-code tool paths of 3D printing and CNC, in 3D | `brew install --cask furkansariboga/tap/gcode-quick-look` |
 | [PCB Layer Quick Look](https://github.com/furkansariboga/pcb-layer-quick-look) | Gerber and Excellon files: layers and drill holes of circuit boards | `brew install --cask furkansariboga/tap/pcb-layer-quick-look` |
@@ -84,7 +84,7 @@ macOS için Quick Look uygulamaları. Finder'da bir dosya seçip boşluk tuşuna
 | Uygulama | Gösterdiği dosyalar | Kurulum |
 | --- | --- | --- |
 | [CAD Quick Look](https://github.com/furkansariboga/cad-quick-look) | STEP, IGES, BREP, STL, 3MF, OBJ ve başka 3D dosyalar | `brew install --cask furkansariboga/tap/cad-quick-look` |
-| [DXF Quick Look](https://github.com/furkansariboga/dxf-quick-look) | DXF çizimleri | `brew install --cask furkansariboga/tap/dxf-quick-look` |
+| [Drawing Quick Look](https://github.com/furkansariboga/drawing-quick-look) | DXF çizimleri | `brew install --cask furkansariboga/tap/drawing-quick-look` |
 | [FCStd Quick Look](https://github.com/furkansariboga/fcstd-quick-look) | FreeCAD belgeleri (.FCStd), 3D olarak | `brew install --cask furkansariboga/tap/fcstd-quick-look` |
 | [G-code Quick Look](https://github.com/furkansariboga/gcode-quick-look) | 3D baskı ve CNC için G-code takım yolları, 3D olarak | `brew install --cask furkansariboga/tap/gcode-quick-look` |
 | [PCB Layer Quick Look](https://github.com/furkansariboga/pcb-layer-quick-look) | Gerber ve Excellon dosyaları: devre kartlarının katmanları ve delikleri | `brew install --cask furkansariboga/tap/pcb-layer-quick-look` |
