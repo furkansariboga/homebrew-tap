@@ -1,6 +1,6 @@
 cask "circuit-quick-look" do
-  version "1.0.0"
-  sha256 "d02aa2165f68d846385f2a0e706e5d4075a016b95b86662128c2577da0f44087"
+  version "1.0.1"
+  sha256 "1687b6fd88504fcbda55b766a60611c8ca5c693b337a9c2fb1b63ec77e39abf1"
 
   url "https://github.com/furkansariboga/circuit-quick-look/releases/download/v#{version}/CircuitQuickLook-#{version}.zip"
   name "Circuit Quick Look"
