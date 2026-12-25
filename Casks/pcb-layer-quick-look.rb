@@ -1,6 +1,6 @@
 cask "pcb-layer-quick-look" do
-  version "1.0.0"
-  sha256 "d742add96e7d06124aa517bcb24c5dd4781f0eff77c4d05277c5f1ddb391c973"
+  version "1.0.1"
+  sha256 "e567520d7bacda274e62cca14e948ee946e7c824d97577838a1ec721fae649fe"
 
   url "https://github.com/furkansariboga/pcb-layer-quick-look/releases/download/v#{version}/PCBLayerQuickLook-#{version}.zip"
   name "PCB Layer Quick Look"
