@@ -1,6 +1,6 @@
 cask "code-quick-look" do
-  version "1.1.0"
-  sha256 "d318ea804198f601d330172a74a93bad7e2aadfca9070ab8a32b23e29a56d431"
+  version "1.1.1"
+  sha256 "3b26865708d8d7d866f7b17d30ab5d83b61d20bbd0c86fbe7d7178ac6c4f43e9"
 
   url "https://github.com/furkansariboga/code-quick-look/releases/download/v#{version}/CodeQuickLook-#{version}.zip"
   name "Code Quick Look"
