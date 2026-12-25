@@ -1,6 +1,6 @@
 cask "gcode-quick-look" do
-  version "1.0.0"
-  sha256 "085849cbb109ad2dd4047d8782d74acf0fa5012bf12bde3f1954a4fc52658e29"
+  version "1.0.1"
+  sha256 "3be2ccabc38f3f38ee7a8615e9fc80b03354b2d55dd24abbca55bad4c664dcb1"
 
   url "https://github.com/furkansariboga/gcode-quick-look/releases/download/v#{version}/GCodeQuickLook-#{version}.zip"
   name "G-code Quick Look"
