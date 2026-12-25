@@ -1,6 +1,6 @@
 cask "data-quick-look" do
-  version "1.0.0"
-  sha256 "70807c566118cb20b5a524137f43d4235c51fb12229836a7f0fe5386f392f091"
+  version "1.0.1"
+  sha256 "2471c93bb960167f98c9027ccb809f3f073cb93c73e04f3256c36617d67eeba0"
 
   url "https://github.com/furkansariboga/data-quick-look/releases/download/v#{version}/DataQuickLook-#{version}.zip"
   name "Data Quick Look"
