@@ -1,6 +1,6 @@
 cask "mesh-quick-look" do
-  version "1.0.0"
-  sha256 "1780ad1514fe860143e666ca1e4976e3182dabc4003c851da7fde88e4efb3d0c"
+  version "1.0.1"
+  sha256 "d209aa05ea61e1219695933d800805ae63dfb4aa356193b573528a41ef93c489"
 
   url "https://github.com/furkansariboga/mesh-quick-look/releases/download/v#{version}/MeshQuickLook-#{version}.zip"
   name "Mesh Quick Look"
