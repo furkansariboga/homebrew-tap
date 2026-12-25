@@ -1,6 +1,6 @@
 cask "markdown-quick-look" do
-  version "1.0.0"
-  sha256 "5c1259e1ae43e5ebe0b6aa1d1bbc2bb4820fbbf7af4f1e8199934ed462cb169e"
+  version "1.0.1"
+  sha256 "f2f84b6ab7e4acbaf0821af22aa44d52b52e4cd420098c77f62f38b119f83d7e"
 
   url "https://github.com/furkansariboga/markdown-quick-look/releases/download/v#{version}/MarkdownQuickLook-#{version}.zip"
   name "Markdown Quick Look"
