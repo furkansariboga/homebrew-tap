@@ -1,6 +1,6 @@
 cask "drawing-quick-look" do
-  version "1.0.1"
-  sha256 "92a12a86a656c931f29052ecd533d0feea0b821ae0584650950251327e7ef8ac"
+  version "1.0.2"
+  sha256 "c67efe8cc07835684fb26582846e8ac6b6b2e89c82776a6d769f56e3e7d323ba"
 
   url "https://github.com/furkansariboga/drawing-quick-look/releases/download/v#{version}/DrawingQuickLook-#{version}.zip"
   name "Drawing Quick Look"
